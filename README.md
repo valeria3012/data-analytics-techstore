@@ -73,3 +73,65 @@ La documentación específica de las consultas y los resultados esperados está 
 ## Alcance y próximos pasos
 
 Los datos corresponden al conjunto de ejemplo de marzo de 2024 provisto por el curso. Las siguientes etapas del proyecto incorporarán cruces de tablas, Power Query, Power BI y DAX. El dashboard todavía no forma parte de estas entregas.
+
+
+
+---
+
+## Módulo 5 — Consultas SQL con JOINs
+
+**Título:** Cruzando tablas para enriquecer el análisis.
+
+### Objetivo
+
+Integrar las tablas relacionales de RetailPro para enriquecer
+el análisis comercial y preparar la fuente de datos para
+un futuro dashboard de Power BI.
+
+### Archivos
+
+- [Script SQL - Módulo 5](RetailPro/m5_consultas_joins.sql)
+- [Documentación técnica de RetailPro](RetailPro/README.md)
+
+### Competencias aplicadas
+
+- INNER JOIN para integrar tablas relacionales.
+- LEFT JOIN e IS NULL para identificar registros sin ventas.
+- UNION ALL para consolidar operaciones de distintos períodos.
+- CTE y subconsultas.
+- Clasificación mediante CASE WHEN, contemplando empates.
+- Validación de integridad y consistencia de resultados.
+- Análisis comercial y documentación de hallazgos.
+
+### Principales resultados
+
+| Indicador | Resultado |
+| --- | ---: |
+| Facturación total | 6.444,00 |
+| Ticket promedio | 644,40 |
+| Ventas registradas | 10 |
+| Clientes registrados | 7 |
+| Clientes compradores | 5 |
+| Clientes sin compras | 2 |
+| Productos del catálogo | 7 |
+| Productos sin ventas | 1 |
+| Participación de Computación | 76,82% |
+| Participación de Laptop Pro 15 | 55,87% |
+
+### Control de calidad
+
+Se validó que los JOINs mantienen las métricas originales
+del Módulo 4, sin duplicar operaciones ni alterar la facturación.
+
+Se incorporaron las recomendaciones de la devolución docente,
+incluyendo el tratamiento de empates en CASE WHEN y el uso
+de ;WITH para iniciar expresiones CTE.
+
+El script completo se ejecutó correctamente en SQL Server,
+obteniendo ocho conjuntos de resultados y 32 filas.
+
+### Próximos pasos
+
+Utilizar la información enriquecida para desarrollar
+indicadores, visualizaciones y dashboards de inteligencia
+de negocios en Power BI.
